@@ -105,5 +105,5 @@ int main() {
     enqueue(ll, nodeF);
     enqueue(ll, n);
     
-    return 0;
+    return 1;
 }
